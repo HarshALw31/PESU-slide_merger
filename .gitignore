@@ -1,0 +1,9 @@
+*.pdf
+*.ppt
+*.pptx
+*.htm
+*.html
+*.zip
+*.exe
+pesu-debug*
+.env
